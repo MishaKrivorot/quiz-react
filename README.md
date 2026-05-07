@@ -62,7 +62,7 @@ src/
 
 Встановлення та запуск
 1. Клонування репозиторію
-git clone https://github.com/USERNAME/quiz-react.git
+git clone https://github.com/MishaKrivorot/quiz-react
 2. Перехід у папку проєкту
 cd quiz-react
 3. Встановлення залежностей
